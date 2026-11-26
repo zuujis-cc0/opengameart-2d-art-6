@@ -1,0 +1,50 @@
+== Sources and licenses for our artwork ==
+
+data/image/cursor_cut_closed_px.png
+data/image/cursor_cut_open_px.png
+    Source: https://www.rawpixel.com/image/6488381/png-sticker-vintage
+    License: Public Domain
+    Customized in GIMP by thp
+
+data/image/cursor_harvest_grab_px.png
+data/image/cursor_harvest_px.png
+    Source: https://www.rawpixel.com/image/6870635/png-sticker-public-domain
+    License: Public Domain
+    Customized in GIMP by thp
+
+data/image/cursor_swatter_px.png
+    Source: https://openclipart.org/detail/2469/fly-swatter
+    License: CC-0 Public Domain
+    Author: liftarn
+
+data/image/cursor_swatter_hit_px.png
+    Source: https://openclipart.org/detail/211412/splat
+    License: CC-0 Public Domain
+    Author: Sev
+    Customized in GIMP by thp
+
+data/image/leafpx1.png
+data/image/leafpx2.png
+data/image/leafpx3.png
+    Source: https://opengameart.org/content/stylized-branches-texture
+    License: CC-0 Public Domain
+    Customized in GIMP by thp
+
+data/image/logo-bg.png
+    Source: Created by thp from scratch in Inkscape (mars part see mars.png)
+    License: CC-0 Public Domain
+    Remarks: Source in docs/original_artwork/logo.svg; Font: Zenith BRK
+    Font Used: https://www.1001fonts.com/zenith-brk-font.html
+
+data/image/mars.png
+    Source: https://www.publicdomainpictures.net/de/view-image.php?image=86459&picture=mars
+    License: CC-0 Public Domain
+    Author: Dawn Hudson
+    Customized in GIMP by thp
+
+data/image/tomatopx-fresh.png
+data/image/tomatopx-ripe.png
+data/image/tomatopx-yellow.png
+    Source: https://opengameart.org/content/good-fruits-m484-games
+    Original author: Master484
+    Customized and redrawn in GIMP by thp
